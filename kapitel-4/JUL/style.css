@@ -47,7 +47,7 @@ header{
         a{
 
             background-color: var(--dark-walnut);
-            color: black;
+            color: var(--metallic-gold);
             text-decoration: none;
             padding: 15px;
             max max-width: 100px;
@@ -71,7 +71,7 @@ main{
       figure {
         width: 400px;
         padding: 20px;
-        background-color: var(--onyx);
+        background-color: var(--olive-leaf);
         margin: auto;
         text-align: center;
         img{
